@@ -31,16 +31,21 @@ Enter a test password: Abcdefgh123!
 Strong
 ```
 
+### Dice roller ('dice_roll.py)
+Computer picks a random number from 1 to 6, you roll the dice.
+
+```
+
+
 ## How to run
-You need Python 3.
+You need Python 3. Run any program like this:
 
 ```bash
-python letter_counter.py
-python calculator.py
-python password_strength_checker.py
+python3 calculator.py
 ```
 
 ## What I learned
 - Using `while` and `for` loops
 - Making decisions with `if`, `elif` and `else`
 - Getting user input and converting it to numbers
+- Random numbers with `random`
