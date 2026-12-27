@@ -1,7 +1,11 @@
-num1 = float(input("Enter first number: "))
-op = input("Enter operator: ")
-num2 = float(input("Enter second number: "))
-
+try:
+    num1 = float(input("Enter first number: "))
+    op = input("Enter operator: ")
+    num2 = float(input("Enter second number: "))
+except ValueError:
+    print("Please enter a valid number")
+    raise SystemExit
+    
 if op == '+':
     print(num1 + num2)
 elif op == '-':
@@ -16,5 +20,3 @@ elif op == '/':
         print(num1 / num2)
 else:
     print("Invalid operator")
-    
-    
