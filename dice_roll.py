@@ -6,6 +6,6 @@ while True:
         break
 
     # pick a random number from 1 to 6 with random.randint
-    number = random.randit(1,6)
+    number = random.randint(1,6)
     # print it
     print(f"You rolled {number}!")
