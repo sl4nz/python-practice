@@ -35,7 +35,9 @@ Strong
 Computer picks a random number from 1 to 6, you roll the dice.
 
 ```
-
+Press Enter to roll (or type quit): 
+You rolled 4!
+```
 
 ## How to run
 You need Python 3. Run any program like this:
