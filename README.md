@@ -23,12 +23,21 @@ Enter second number: 4
 2.5
 ```
 
+### password_strength_checker ('password_strength_checker.py')
+Rates a password as Weak, Okay or Strong based on its length, numbers, uppercase letters and symbols. It's a learning project, so don't enter real passwords.
+
+```
+Enter a test password: Abcdefgh123!
+Strong
+```
+
 ## How to run
 You need Python 3.
 
 ```bash
 python letter_counter.py
 python calculator.py
+python password_strength_checker.py
 ```
 
 ## What I learned
